@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+
+{% load static %}
+<section class="hero">
+
+</section>
+
+<section class="projects">
+    <h2>Featured Projects</h2>
+    <div class="project-grid">
+        <div class="project-card">
+            <img src="{% static 'images/kanban-app.png' %}" alt="project-1">
+            <h3>kanban app</h3>
+        </div>
+        <div class="project-card">
+            <img src="{% static 'images/image-editor.png' %}" alt="project-1">
+            <h3>Image Editor</h3>
+        </div>
+        <div class="project-card">
+            <img src="{% static 'images/lazarev.png' %}" 
+            alt="project-1">
+            <h3>Lazarev</h3>
+        </div>
+        <div class="project-card">
+            <img src="{% static 'images/todo.png' %}" alt="project-1">
+            <h3>Todo</h3>
+        </div>
+    </div>
+</section>
+
+{% endblock content %}
